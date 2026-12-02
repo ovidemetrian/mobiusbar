@@ -73,14 +73,14 @@ Because the future of intelligence isn't about making machines smarter — it's 
 - 📺 **The Stage** → [youtube.com/@mobiusbar](https://youtube.com/@mobiusbar)
 - 📜 **The Laws on the wall** → [10lawsofai.com](https://10lawsofai.com)
 
-**MADE BY OVI** · Concept & design: Ovi Demetrian
+**MADE BY OVI** · Design by Ovi Demetrian
 
 ---
 
 ## 🔍 Möbius Bar Desk
 
 **Three AI agents that check each other on news and claims.**  
-*Lumină, nu vrăjeală. (Light, not deception.)*
+*Lumină, nu vrăjală. (Light, not trickery, not deception.)*
 
 Robin Hood · Sherlock · The Eternal Bartender
 
@@ -146,7 +146,7 @@ Every report stays visible in the order it was made — **Law 8: Preservation of
 
 ## Also See
 
-- **GGI Control Panel** (AGI governance framework) → https://ovidemetrian.github.io/GGI-GENIAL-GENUINE-INTELIGENCE/
+- **GGI Control Panel** (AI governance framework) → https://ovidemetrian.github.io/GGI-GENIAL-GENUINE-INTELLIGENCE/
 - **My Future Past** (Audio-player résumé) → https://ovidemetrian.github.io/my-future-past/
 - **NoEscape Navigator** (Dark pattern museum) → https://ovidemetrian.github.io/Netscape/
 - **YouTube Channel** → https://youtube.com/@mobiusbar
