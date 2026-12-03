@@ -36,6 +36,8 @@ Every Thursday the stools get pushed together and one question goes on the table
 > *"If you don't struggle with a thought, the thought is not yours."*
 >
 > *"Everybody's got AI. Nobody's got a clue."*
+>
+> *"My word is your prompt."*
 
 ## The Philosophy
 
