@@ -40,6 +40,8 @@ Every Thursday the stools get pushed together and one question goes on the table
 > *"My word is your prompt."*
 >
 > *"Watch my prompt."*
+>
+> *"Seeing is not knowing. Generating is not understanding."*
 
 ## The Philosophy
 
