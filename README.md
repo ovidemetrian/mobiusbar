@@ -38,6 +38,8 @@ Every Thursday the stools get pushed together and one question goes on the table
 > *"Everybody's got AI. Nobody's got a clue."*
 >
 > *"My word is your prompt."*
+>
+> *"Watch my prompt."*
 
 ## The Philosophy
 
