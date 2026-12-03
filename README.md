@@ -33,7 +33,7 @@ Every Thursday the stools get pushed together and one question goes on the table
 
 **Last call:** every night ends with a bumper sticker.
 
-> *"If you don't struggle with the thought, the thought is not yours."*
+> *"If you don't struggle with a thought, the thought is not yours."*
 
 ## The Philosophy
 
